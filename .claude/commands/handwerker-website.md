@@ -19,12 +19,8 @@ Frag einmalig kurz nach:
 - Welche Seiten? (Standard: Hero, Leistungen, Über uns, Kontakt)
 Wenn keine Antwort: direkt mit Branche-Defaults loslegen.
 
-## Schritt 2: Branche → Referenz laden
-- Handwerker (Elektriker, Fliesenleger, Maler…) → references/handwerker.md
-- Restaurant / Café / Imbiss → references/restaurant-reinigung.md
-- Friseur / Kosmetik / Beauty → references/friseur.md
-- Reinigung / Gebäudeservice → references/restaurant-reinigung.md
-- Bauunternehmen / Tiefbau → references/bau.md
+## Schritt 2: Branche → Referenz
+Passende Referenz aus diesem Dokument weiter unten laden.
 
 ## Schritt 3: Dateistruktur
 Immer separate Dateien:
@@ -96,3 +92,95 @@ CSS:
 - [ ] Hamburger-Menü vorhanden
 - [ ] Kein border-radius über 8px auf Karten
 - [ ] Echter Ortsname und Firmenname im Text
+
+---
+
+# Referenzen
+
+## Handwerker (Elektriker, Fliesenleger, Maler…)
+
+### Farbpaletten
+- A) Dunkel: bg #1a1a1a, accent #e8a020 (Bernstein)
+- B) Hell: bg #f5f5f3, accent #1c4faa (Blau)
+- C) Rot: bg #ffffff, accent #c0392b (Rot)
+
+### Schriften
+- Headlines: Oswald / Barlow Condensed
+- Fließtext: Inter
+- H1: 60-80px | H2: 36-44px | Body: 16-18px
+
+### Layout
+- Leistungskarten: rechteckig mit linkem Farbbalken
+- Portfolio: 3-spaltiges Masonry-Grid
+- Kontakt: dunkler Hintergrund, Telefon 48px
+- Sektionen abwechseln: hell/dunkel
+
+---
+
+## Friseur / Kosmetik / Beauty
+
+### Farbpaletten
+- A) Hell & Elegant: bg #ffffff, accent #c0392b (Rot)
+- B) Warm & Modern: bg #fdf8f5, accent #8b6f5c (Taupe)
+- C) Dunkel & High-End: bg #0f0f0f, accent #c9a84c (Gold)
+
+### Schriften
+- Headlines: Playfair Display / Cormorant Garamond
+- H1: 56-70px | H2: 32-40px
+
+### Besonderheiten
+- Termin-Button in Navbar + Hero + floating auf Mobile
+- Große Bildgalerie (Masonry oder Grid)
+- Preisliste: Leistung links, Preis rechts
+- Team: quadratische Fotos, Name + Position
+- Kein Kontaktformular nötig — Telefon + Booking-Link reicht
+
+---
+
+## Restaurant / Café / Imbiss
+
+### Farbpaletten
+- A) Warm: bg #1c1410, accent #d4863a (Orange)
+- B) Frisch: bg #ffffff, accent #2d7d46 (Grün)
+
+### Schriften
+- Headlines: Playfair Display / Libre Baskerville
+- H1: 64-80px
+
+### Besonderheiten
+- Ken-Burns Effekt im Hero (scale 1.0 → 1.05 über 8s)
+- Speisekarte mit Kategorie-Tabs
+- Reservierung-CTA prominent
+
+---
+
+## Reinigung / Gebäudeservice
+
+### Farbpaletten
+- A) Blau: bg #f0f7ff, accent #1a6fba
+- B) Grün: bg #f4faf5, accent #2a8a4a
+
+### Besonderheiten
+- Leistungen als SVG Icon-Grid
+- Preispakete: Basis / Standard / Premium
+- Kontaktformular: "Kostenloses Angebot anfordern"
+
+---
+
+## Bauunternehmen / Tiefbau
+
+### Farbpaletten
+- A) Industriell: bg #111111, accent #f5a623 (Orange)
+- B) Seriös: bg #f2f2f0, accent #1c3a6e (Dunkelblau)
+
+### Schriften
+- Headlines: Barlow Condensed / Oswald
+- H1: 70-90px, letter-spacing: -0.02em
+
+### Besonderheiten
+- "Referenzen" nicht "Portfolio"
+- Zahlen NUR wenn echt — niemals erfunden
+- Headline kurz: "Hochbau. Schlüsselfertig. Köln."
+- Projekt-Karten: Bild + Overlay mit Name + Ort + Jahr
+- Optional: Fuhrpark/Geräte-Sektion
+- Animation: split headline, staggered Projekt-Karten
